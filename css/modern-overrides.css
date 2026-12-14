@@ -386,3 +386,18 @@ button:focus-visible, a:focus-visible {
   .stats { grid-template-columns: 1fr; }
   .sidebar nav { grid-template-columns: 1fr; }
 }
+
+/* Fix sidebar brand visibility */
+.sidebar h2 {
+    color: #ffffff !important;
+    opacity: 1;
+    visibility: visible;
+}
+
+.sidebar h2 span {
+    color: #91a5ff !important;
+}
+
+.sidebar .sidebar-subtitle {
+    color: #a9b7d1 !important;
+}
