@@ -28,10 +28,10 @@ https://piyusha1211.github.io/gtm-contentops-studio/
 ![GTM ContentOps Dashboard](screenshots/Dashboard.png)
 
 ### 2. Content Library
-![Content Library](screenshots/Content Library.png)
+![Content Library](screenshots/Content-Library.png)
 
 ### 3. Quality Assurance
-![Quality Assurance](screenshots/Quality Assurance.png)
+![Quality Assurance](screenshots/Quality-Assurance.png)
 
 ---
 
