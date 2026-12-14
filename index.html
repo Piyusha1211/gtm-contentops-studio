@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTM ContentOps Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>ContentOps<span>.</span></h2>
+        <p class="sidebar-subtitle">ENTERPRISE WORKSPACE</p>
+
+        <nav>
+            <a href="#dashboard" class="active">▦ Dashboard</a>
+            <a href="#library">▤ Content Library</a>
+            <a href="#requests">◷ Content Requests</a>
+            <a href="#publisher">▣ Web Publisher</a>
+            <a href="#quality">✓ Quality Assurance</a>
+            <a href="#ai">✦ GenAI Assistant</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            GTM CONTENT DELIVERY<br>
+            <small>Portfolio Demonstration</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">CONTENT OPERATIONS / WORKSPACE</p>
+                <h1>GTM ContentOps Studio</h1>
+                <p class="muted">Manage, optimize and publish go-to-market content.</p>
+            </div>
+            <div class="user-badge">CA</div>
+        </header>
+
+        <section id="dashboard">
+            <div class="welcome">
+                <div>
+                    <h2>Content Operations Dashboard</h2>
+                    <p>Monitor content assets, requests and publishing quality.</p>
+                </div>
+                <button onclick="showSection('library')">+ Manage Content</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <p>Total Assets</p>
+                    <h2 id="totalAssets">0</h2>
+                    <small>Content library</small>
+                </div>
+                <div class="stat-card">
+                    <p>Pending Requests</p>
+                    <h2 id="pendingRequests">0</h2>
+                    <small>Awaiting completion</small>
+                </div>
+                <div class="stat-card">
+                    <p>Published Assets</p>
+                    <h2 id="publishedAssets">0</h2>
+                    <small>Ready and published</small>
+                </div>
+                <div class="stat-card">
+                    <p>QA Issues</p>
+                    <h2 id="qaIssues">0</h2>
+                    <small>Content validation</small>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h3>Recent Content Assets</h3>
+                <div id="recentAssets"></div>
+            </div>
+        </section>
+
+        <section id="library" class="workspace-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Content Library</h2>
+                    <p class="muted">Manage centralized marketing and GTM assets.</p>
+                </div>
+                <button onclick="addContent()">+ Add Content</button>
+            </div>
+
+            <input type="text" id="searchInput"
+                placeholder="Search content by title..."
+                oninput="renderLibrary()">
+
+            <select id="categoryFilter" onchange="renderLibrary()">
+                <option value="">All Categories</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Research">Research</option>
+                <option value="Campaign">Campaign</option>
+                <option value="Webinar">Webinar</option>
+            </select>
+
+            <div id="contentLibrary" class="table-container"></div>
+        </section>
+
+        <section id="requests" class="workspace-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Content Requests</h2>
+                    <p class="muted">Track content updates and delivery workflows.</p>
+                </div>
+                <button onclick="addRequest()">+ New Request</button>
+            </div>
+            <div id="requestList" class="panel"></div>
+        </section>
+
+        <section id="publisher" class="workspace-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Web Publisher</h2>
+                    <p class="muted">Preview content using standardized publishing templates.</p>
+                </div>
+            </div>
+
+            <div class="panel">
+                <label>Page heading</label>
+                <input id="pageTitle" value="Transforming Business Through Innovation">
+
+                <label>Page description</label>
+                <textarea id="pageDescription">Explore insights, strategies and solutions designed to help organizations navigate digital transformation.</textarea>
+
+                <label>Call-to-action text</label>
+                <input id="pageCTA" value="Explore Insights">
+
+                <button onclick="previewPage()">Preview Page</button>
+
+                <div id="pagePreview" class="preview">
+                    <p class="eyebrow">PUBLISHING PREVIEW</p>
+                    <h2>Transforming Business Through Innovation</h2>
+                    <p>Explore insights, strategies and solutions designed to help organizations navigate digital transformation.</p>
+                    <button>Explore Insights</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="quality" class="workspace-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Content Quality Assurance</h2>
+                    <p class="muted">Check metadata completeness and publishing readiness.</p>
+                </div>
+                <button onclick="runQA()">Run Quality Check</button>
+            </div>
+            <div id="qaResults" class="panel">
+                Run a quality check to inspect your content library.
+            </div>
+        </section>
+
+        <section id="ai" class="workspace-section">
+            <div class="section-heading">
+                <div>
+                    <h2>GenAI Content Assistant</h2>
+                    <p class="muted">Explore AI-assisted content optimization.</p>
+                </div>
+            </div>
+
+            <div class="panel">
+                <label>Original marketing description</label>
+                <textarea id="aiInput" placeholder="Enter a marketing description..."></textarea>
+
+                <label>Optimization task</label>
+                <select id="aiTask">
+                    <option value="professional">Professional rewrite</option>
+                    <option value="headline">Generate headline</option>
+                    <option value="seo">Generate SEO description</option>
+                    <option value="alt">Generate image alt text</option>
+                </select>
+
+                <button onclick="generateSuggestion()">Generate Suggestion</button>
+
+                <div id="aiOutput" class="preview">
+                    Your optimized content will appear here.
+                </div>
+                <small class="muted">Demonstration uses a local rule-based suggestion engine. For actual GenAI output, use the documented ChatGPT prompts in the prompts folder and review results before publishing.</small>
+            </div>
+        </section>
+
+        <footer>
+            GTM ContentOps Studio · Portfolio Project · 2026
+        </footer>
+
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
