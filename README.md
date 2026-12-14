@@ -1,5 +1,67 @@
 
 # GTM ContentOps Studio
+
+### Content Operations & GTM Management Platform
+
+A modern enterprise-style Content Operations platform designed to manage, organize, validate and publish Go-To-Market (GTM) content.
+
+<p align="center">
+
+  <a href="https://piyusha1211.github.io/gtm-contentops-studio/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-4263EB?style=for-the-badge" />
+  </a>
+
+  <a href="https://github.com/Piyusha1211/gtm-contentops-studio">
+    <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github" />
+  </a>
+
+</p>
+
+## Live Demo
+
+**Explore the application:**  
+https://piyusha1211.github.io/gtm-contentops-studio/
+
+## Application Screenshots
+
+### 1. Dashboard
+![GTM ContentOps Dashboard](screenshots/dashboard.png)
+
+### 2. Content Library
+![Content Library](screenshots/content-library.png)
+
+### 3. Quality Assurance
+![Quality Assurance](screenshots/quality-assurance.png)
+
+---
+
+## Project Overview
+
+GTM ContentOps Studio is a web-based content operations workspace that helps organize marketing assets, manage content requests, monitor publishing workflows and perform content quality checks.
+
+## Key Features
+
+- Content Operations Dashboard
+- Centralized Content Library
+- Content Request Management
+- Web Publishing Workspace
+- Quality Assurance and Validation
+- GenAI Assistant Interface
+
+## Technology Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- Pandas
+- Pytest
+
+## Repository
+
+https://github.com/Piyusha1211/gtm-contentops-studio
+
+# GTM ContentOps Studio
 ### AI-Assisted Content Management, Publishing & Quality Assurance Platform
 
 GTM ContentOps Studio is a portfolio MVP that simulates enterprise go-to-market (GTM) content delivery workflows.
