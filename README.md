@@ -25,13 +25,13 @@ https://piyusha1211.github.io/gtm-contentops-studio/
 ## Application Screenshots
 
 ### 1. Dashboard
-![GTM ContentOps Dashboard](screenshots/dashboard.png)
+![GTM ContentOps Dashboard](screenshots/Dashboard.png)
 
 ### 2. Content Library
-![Content Library](screenshots/content-library.png)
+![Content Library](screenshots/Content Library.png)
 
 ### 3. Quality Assurance
-![Quality Assurance](screenshots/quality-assurance.png)
+![Quality Assurance](screenshots/Quality Assurance.png)
 
 ---
 
