@@ -1,0 +1,7 @@
+id,title,category,description,owner,status,image_alt,url
+GTM001,Digital Transformation Guide,Marketing,Explore strategies for enterprise digital transformation,Marketing Team,Published,Digital transformation illustration,https://example.com/guide
+GTM002,2026 Market Insights,Research,Industry trends and market opportunities,Research Team,Published,,https://example.com/insights
+GTM003,Cloud Innovation Webinar,Webinar,Discover cloud technologies and business innovation,Events Team,Draft,Cloud innovation webinar banner,
+GTM004,Customer Growth Campaign,Campaign,Strategies to improve customer engagement and growth,Marketing Team,In Review,Customer growth campaign image,https://example.com/growth
+GTM005,AI Business Solutions,Marketing,,Digital Team,Draft,,https://example.com/ai
+GTM006,Global Technology Outlook,Research,Technology trends and business insights,Research Team,Published,Global technology outlook graphic,https://example.com/outlook

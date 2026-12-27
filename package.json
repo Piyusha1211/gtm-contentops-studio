@@ -1,0 +1,14 @@
+{
+  "name": "gtm-contentops-studio",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "GTM ContentOps Studio with optional server-side OpenAI content generation",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
